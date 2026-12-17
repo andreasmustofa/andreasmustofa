@@ -8,13 +8,22 @@ I'm Andreas Mustofa, a Solution Architect with an engineering background spannin
 
 I enjoy connecting technology with real-world problems — from designing infrastructure and system architecture to building scalable applications and guiding products from idea to delivery.
 
-\<p align="center">   \<a href="[https://andreas.noktura.my.id/](https://andreas.noktura.my.id/)">     \<img src="[https://img.shields.io/badge/Explore_My_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Explore_My_Portfolio-0F172A?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="mailto\:andreasmustofa.work\@gmail.com">     \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s_Connect-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" />   \</a> \</p>
+<p align="center">
+  <a href="https://andreas.noktura.my.id/">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:andreasmustofa.work@gmail.com">
+    <img src="https://img.shields.io/badge/Let's_Connect-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" />
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=andreasmustofa&label=Profile%20Views&color=38BDF8&style=flat](https://komarev.com/ghpvc/?username=andreasmustofa\&label=Profile%20Views\&color=38BDF8\&style=flat)" alt="Profile views" /> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=andreasmustofa&label=Profile%20Views&color=38BDF8&style=flat" alt="Profile views" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg](https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg)" width="160" alt="Bear Icon" />
-\</p>
+<p align="center">
+  <img src="https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg" width="160" alt="Bear Icon" />
+</p>
 
 ---
 
@@ -55,42 +64,48 @@ I'm involved in different teams, products, and initiatives across software engin
 
 **Backend & Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,python](https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,python)" alt="Backend technologies" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,python" alt="Backend technologies" />
+</p>
 
 **Frontend & Mobile**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=vue,nuxt,nextjs,tailwind,html,css,flutter](https://skillicons.dev/icons?i=vue,nuxt,nextjs,tailwind,html,css,flutter)" alt="Frontend and mobile technologies" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,nuxt,nextjs,tailwind,html,css,flutter" alt="Frontend and mobile technologies" />
+</p>
 
 **Database & Infrastructure**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,linux,nginx,cloudflare,aws](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,linux,nginx,cloudflare,aws)" alt="Database and infrastructure technologies" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,linux,nginx,cloudflare,aws" alt="Database and infrastructure technologies" />
+</p>
 
 **Development Tools**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,arduino](https://skillicons.dev/icons?i=git,github,vscode,figma,arduino)" alt="Development tools" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,arduino" alt="Development tools" />
+</p>
 
 ## Let's Connect
 
-\<p align="left">
-&#x20; \<a href="[https://id.linkedin.com/in/andreas-mustofa-9b594b1a0](https://id.linkedin.com/in/andreas-mustofa-9b594b1a0)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/andreas.mustofa](https://instagram.com/andreas.mustofa)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.youtube.com/@andrmust](https://www.youtube.com/@andrmust)">
-&#x20;   \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://id.linkedin.com/in/andreas-mustofa-9b594b1a0">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/andreas.mustofa">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.youtube.com/@andrmust">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+</p>
 
-**Email:** [andreasmustofa.work@gmail.com](mailto\:andreasmustofa.work@gmail.com)
+**Email:** [andreasmustofa.work@gmail.com](mailto:andreasmustofa.work@gmail.com)
 
 **Portfolio:** [andreas.noktura.my.id](https://andreas.noktura.my.id/)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Build with curiosity. Design with purpose. Stay bear-powered. 🐻\</i>
-\</p>
+<p align="center">
+  <i>Build with curiosity. Design with purpose. Stay bear-powered. 🐻</i>
+</p>
