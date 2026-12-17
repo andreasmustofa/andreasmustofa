@@ -83,7 +83,7 @@ I'm involved in different teams, products, and initiatives across software engin
 **Development Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,arduino" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development tools" />
 </p>
 
 ## Let's Connect
