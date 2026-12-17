@@ -17,7 +17,7 @@
 
 - 🤝 I’m creator of [Wonodigi ID](https://www.wonodigi.id/) [Hasta System](https://www.hasta.id/)
 
-- 👨‍💻 All of my projects are available at [Github/](github.com/andreasmustofa/andreasmustofa/)
+- 👨‍💻 All of my projects are available at [Github](github.com/andreasmustofa/andreasmustofa/)
 
 - 📝 Catch me on [Noctura](https://www.noktura.my.id/)
 
@@ -25,7 +25,7 @@
 
 - 📫 How to reach me **andreasmustofa.work@gmail.com**
 
-- 📄 Know about my experiences [Andreas/]([https://andreas.noktura.my.id/)
+- 📄 Know about my experiences [Andreas]([https://andreas.noktura.my.id/)
 
 - ⚡ Fun fact **I think i'm bear**
 
