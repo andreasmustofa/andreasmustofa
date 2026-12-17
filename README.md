@@ -1,41 +1,100 @@
-<h1 align="center">Hi 👋, I'm @andreasmustofa</h1>
-<h3 align="center">A passionate Bear-powered developer</h3>
+# Hi, I'm Andreas Mustofa 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=andreasmustofa&label=Profile%20views&color=0e75b6&style=flat" alt="andreasmustofa" /> </p>
+### 🐻 Bear-powered Developer · Solution Architect · Full-stack Engineer
 
-<p align="center">
-  <img src="https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg" width="200" alt="Bear Icon" />
-</p>
+**Steady through the complex.**
 
+I'm Andreas Mustofa, a Solution Architect with an engineering background spanning network infrastructure, systems, cloud platforms, and software development.
 
+I enjoy connecting technology with real-world problems — from designing infrastructure and system architecture to building scalable applications and guiding products from idea to delivery.
 
-- 🔭 I’m currently working on [Vortex](https://www.vortex.so/)
+\<p align="center">   \<a href="[https://andreas.noktura.my.id/](https://andreas.noktura.my.id/)">     \<img src="[https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0F172A?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="mailto\:andreasmustofa.work\@gmail.com">     \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S%20CONNECT-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" />   \</a> \</p>
 
-- 🌱 I’m currently learning **Solution Architecture**
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=andreasmustofa&label=Profile%20Views&color=38BDF8&style=flat](https://komarev.com/ghpvc/?username=andreasmustofa\&label=Profile%20Views\&color=38BDF8\&style=flat)" alt="Profile views" /> \</p>
 
-- 👯 I’m stand for [Neon](https://www.neon.id/)
+\<p align="center">   \<img src="[https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg](https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg)" width="160" alt="Bear Icon" /> \</p>
 
-- 🤝 I’m creator of [Wonodigi ID](https://www.wonodigi.id/) [Hasta System](https://www.hasta.id/)
+---
 
-- 👨‍💻 All of my projects are available at [Github](github.com/andreasmustofa/andreasmustofa/)
+## About Me
 
-- 📝 Catch me on [Noctura](https://www.noktura.my.id/)
+- Working across Solution Architecture, Software Engineering, and Technical Leadership.
+- Exploring better ways to design systems and solve engineering problems.
+- Interested in Cloud Infrastructure, DevOps, and Distributed Systems.
+- Building applications with Laravel, Vue, Nuxt, and TypeScript.
+- Experienced in infrastructure, networking, server management, and application development.
+- Building products, businesses, and technology initiatives.
+- 🐻 Bear-powered: patient curiosity, quiet persistence, and a passion for building things.
 
-- 💬 Ask me about **Laravel, Tailwind, Javascript, Next.js, Vue.js, Nuxt**
+## Organizations & Ventures
 
-- 📫 How to reach me **andreasmustofa.work@gmail.com**
+I'm involved in different teams, products, and initiatives across software engineering, technology, and entrepreneurship.
 
-- 📄 Know about my experiences [Andreas]([https://andreas.noktura.my.id/)
+| Organization     | Involvement                                        | Website                                     |
+| ---------------- | -------------------------------------------------- | ------------------------------------------- |
+| **Vortex**       | Professional work and technology initiatives       | [vortex.so](https://www.vortex.so/)         |
+| **Neon**         | Product and technology ecosystem                   | [neon.id](https://www.neon.id/)             |
+| **Wonodigi ID**  | Creator and digital initiatives                    | [wonodigi.id](https://www.wonodigi.id/)     |
+| **Hasta System** | Creator and system development initiatives         | [hasta.id](https://www.hasta.id/)           |
+| **Noctura**      | Independent technology and engineering initiatives | [noktura.my.id](https://www.noktura.my.id/) |
 
-- ⚡ Fun fact **I think i'm bear**
+## What I Work On
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://id.linkedin.com/in/andreas-mustofa-9b594b1a0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="andreasmustofa" height="30" width="40" /></a>
-<a href="https://instagram.com/andreas.mustofa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="andreas.mustofa" height="30" width="40" /></a>
-<!-- <a href="https://www.youtube.com/@andrmust" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="andreasmustofa" height="30" width="40" /></a> -->
-</p>
+| Area                  | Focus                                                        |
+| --------------------- | ------------------------------------------------------------ |
+| Solution Architecture | System design, technical planning, architecture decisions    |
+| Backend Engineering   | API development, business logic, database design             |
+| Frontend Engineering  | Web applications, interactive interfaces, user experience    |
+| Cloud & DevOps        | Infrastructure, deployment, automation, server management    |
+| Systems & Networking  | Network architecture, Linux, server infrastructure           |
+| Technical Leadership  | Engineering collaboration, product delivery, problem-solving |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/laravel/art/master/laravel-logo.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+## Tech Stack & Tools
 
+**Backend & Languages**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,python](https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,python)" alt="Backend technologies" />
+\</p>
+
+**Frontend & Mobile**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=vue,nuxt,nextjs,tailwind,html,css,flutter](https://skillicons.dev/icons?i=vue,nuxt,nextjs,tailwind,html,css,flutter)" alt="Frontend and mobile technologies" />
+\</p>
+
+**Database & Infrastructure**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,linux,nginx,cloudflare,aws](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,linux,nginx,cloudflare,aws)" alt="Database and infrastructure technologies" />
+\</p>
+
+**Development Tools**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,arduino](https://skillicons.dev/icons?i=git,github,vscode,figma,arduino)" alt="Development tools" />
+\</p>
+
+## Let's Connect
+
+\<p align="left">
+&#x20; \<a href="[https://id.linkedin.com/in/andreas-mustofa-9b594b1a0](https://id.linkedin.com/in/andreas-mustofa-9b594b1a0)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/andreas.mustofa](https://instagram.com/andreas.mustofa)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.youtube.com/@andrmust](https://www.youtube.com/@andrmust)">
+&#x20;   \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube" />
+&#x20; \</a>
+\</p>
+
+**Email:** [andreasmustofa.work@gmail.com](mailto\:andreasmustofa.work@gmail.com)
+
+**Portfolio:** [andreas.noktura.my.id](https://andreas.noktura.my.id/)
+
+---
+
+\<p align="center">
+&#x20; \<i>Build with curiosity. Design with purpose. Stay bear-powered. 🐻\</i>
+\</p>
