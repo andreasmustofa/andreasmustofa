@@ -8,11 +8,13 @@ I'm Andreas Mustofa, a Solution Architect with an engineering background spannin
 
 I enjoy connecting technology with real-world problems — from designing infrastructure and system architecture to building scalable applications and guiding products from idea to delivery.
 
-\<p align="center">   \<a href="[https://andreas.noktura.my.id/](https://andreas.noktura.my.id/)">     \<img src="[https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0F172A?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="mailto\:andreasmustofa.work\@gmail.com">     \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S%20CONNECT-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" />   \</a> \</p>
+\<p align="center">   \<a href="[https://andreas.noktura.my.id/](https://andreas.noktura.my.id/)">     \<img src="[https://img.shields.io/badge/Explore_My_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Explore_My_Portfolio-0F172A?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="mailto\:andreasmustofa.work\@gmail.com">     \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s_Connect-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" />   \</a> \</p>
 
 \<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=andreasmustofa&label=Profile%20Views&color=38BDF8&style=flat](https://komarev.com/ghpvc/?username=andreasmustofa\&label=Profile%20Views\&color=38BDF8\&style=flat)" alt="Profile views" /> \</p>
 
-\<p align="center">   \<img src="[https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg](https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg)" width="160" alt="Bear Icon" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg](https://github.com/andreasmustofa/andreasmustofa/raw/main/bear.svg)" width="160" alt="Bear Icon" />
+\</p>
 
 ---
 
@@ -53,15 +55,11 @@ I'm involved in different teams, products, and initiatives across software engin
 
 **Backend & Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,python](https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,python)" alt="Backend technologies" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,python](https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,python)" alt="Backend technologies" /> \</p>
 
 **Frontend & Mobile**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vue,nuxt,nextjs,tailwind,html,css,flutter](https://skillicons.dev/icons?i=vue,nuxt,nextjs,tailwind,html,css,flutter)" alt="Frontend and mobile technologies" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=vue,nuxt,nextjs,tailwind,html,css,flutter](https://skillicons.dev/icons?i=vue,nuxt,nextjs,tailwind,html,css,flutter)" alt="Frontend and mobile technologies" /> \</p>
 
 **Database & Infrastructure**
 
@@ -71,9 +69,7 @@ I'm involved in different teams, products, and initiatives across software engin
 
 **Development Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,arduino](https://skillicons.dev/icons?i=git,github,vscode,figma,arduino)" alt="Development tools" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,arduino](https://skillicons.dev/icons?i=git,github,vscode,figma,arduino)" alt="Development tools" /> \</p>
 
 ## Let's Connect
 
